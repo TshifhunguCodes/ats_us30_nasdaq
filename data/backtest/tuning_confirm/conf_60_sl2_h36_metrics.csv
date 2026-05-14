@@ -1,0 +1,2 @@
+symbol,initial_balance,final_balance,total_return_pct,allowed_sides,allowed_signals,min_score,stop_atr_mult,rr_ratio,require_smc,max_holding_bars,total_trades,winning_trades,losing_trades,breakeven_trades,win_rate_pct,profit_factor,max_drawdown_pct,sharpe_ratio,total_pnl
+conf_60_sl2_h36,10000.0,30949.13,209.49,BUY+SELL,SMC_SETUP,60,2.0,1.0,True,36,800,460,338,2,57.5,1.32,9.31,2.11,20949.13

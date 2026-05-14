@@ -1,0 +1,2 @@
+symbol,initial_balance,final_balance,total_return_pct,allowed_sides,allowed_signals,min_score,stop_atr_mult,rr_ratio,require_smc,max_holding_bars,total_trades,winning_trades,losing_trades,breakeven_trades,win_rate_pct,profit_factor,max_drawdown_pct,sharpe_ratio,total_pnl
+candle_65_rr12_sl25,10000.0,34798.81,247.99,BUY+SELL,SMC_SETUP,65,2.5,1.2,True,48,745,402,341,2,54.0,1.37,10.4,2.33,24798.81

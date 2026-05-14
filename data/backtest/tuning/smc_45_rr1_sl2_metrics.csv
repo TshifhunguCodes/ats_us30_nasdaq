@@ -1,0 +1,2 @@
+symbol,initial_balance,final_balance,total_return_pct,allowed_sides,allowed_signals,min_score,stop_atr_mult,rr_ratio,require_smc,max_holding_bars,total_trades,winning_trades,losing_trades,breakeven_trades,win_rate_pct,profit_factor,max_drawdown_pct,sharpe_ratio,total_pnl
+smc_45_rr1_sl2,10000.0,25593.5,155.94,BUY+SELL,SMC_SETUP,45,2.0,1.0,True,SL_TP_ONLY,814,456,358,0,56.0,1.25,10.51,1.73,15593.5

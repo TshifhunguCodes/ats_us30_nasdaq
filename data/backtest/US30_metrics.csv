@@ -1,0 +1,2 @@
+symbol,initial_balance,final_balance,total_return_pct,allowed_sides,allowed_signals,min_score,stop_atr_mult,rr_ratio,require_smc,max_daily_trades,max_holding_bars,total_trades,winning_trades,losing_trades,breakeven_trades,win_rate_pct,profit_factor,max_drawdown_pct,sharpe_ratio,total_pnl
+US30,10000.0,33891.48,238.91,BUY+SELL,SMC_SETUP,60,2.5,1.0,True,5,48,781,454,326,1,58.1,1.41,7.27,2.57,23891.48
